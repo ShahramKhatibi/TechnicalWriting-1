@@ -1,11 +1,10 @@
-:root{
-  --color-primary:#000;
-  --color-secondary:#fff;
-  --color-accent:#1c69d4;
-  --Heading-Font:'Roboto Mono';
-  --Body-Font:'Roboto';
+:root {
+  --color-primary: #000;
+  --color-secondary: #fff;
+  --color-accent: #1c69d4;
+  --Heading-Font: "Roboto Mono";
+  --Body-Font: "Roboto";
 }
-
 
 :root {
   --color-primary: #000000;
@@ -20,8 +19,8 @@
   --color-tip: #1e8e5a;
 
   /* Typography */
-  --main-font: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
-  --mono-font: 'Roboto Mono', monospace;
+  --main-font: "Roboto", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono-font: "Roboto Mono", monospace;
 }
 
 * {
@@ -207,11 +206,6 @@ body {
 .step-media img[src*="34_1_050"] {
   max-width: 240px;
 }
-
-
-
-
-
 
 .dita-xref {
   color: var(--color-accent);
