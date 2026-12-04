@@ -207,6 +207,10 @@ body {
   max-width: 240px;
 }
 
+.step-media img[src*="caliper_hanger"]{
+width: 300px;
+}
+
 .dita-xref {
   color: var(--color-accent);
   font-weight: 500;
