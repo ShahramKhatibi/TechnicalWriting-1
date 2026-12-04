@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+
+<task id="E92_rear_pad_replacement">
+  <title>Removing and Installing Complete Brake Pad Replacement only (Teves Floating Calipers)</title>
+  <shortdesc>Technicians service procedure for replacing rear brake pads on all E92 models. These
+    pads are installed with Teves style calipers (floating).</shortdesc>
+
+
+  <taskbody>
+    <prereq>
+      <p>Special Tools required:</p>
+      <ul>
+        <li>7mm allen socket (hex) - guide bolts.</li>
+        <li>Brake caliper hanger.</li>
+        <li>34 1 050 caliper compress tool. <image href="assets/34_1_050.jpg" /></li>
+
+        <li>34 1 280 digital calipers.</li>
+        <li># 83 19 2 158 851 - brake pad paste.</li>
+      </ul>
+      <note type="tip">
+        <p>Do not apply grease on the back of brake pads.</p>
+      </note>
+
+
+      <note type="warning">
+        <p><b>Important!</b> <xref href="brake-pad-wear-sensor.dita">Brake Pad Wear Sensor:</xref>
+          After removing the brake pad sensor, a new one must be reinstalled (make sure new brake
+          pad sensor is OEM or else issues can occur).</p>
+        <p>Retaining clip must be replaced when servicing brake pads or rotors on any vehicles older
+          than 48 months!</p>
+        <p>Make sure brake pad guides on caliper surface are cleaned with approved brake cleaner as
+          damaging the surface with a wire brush or any other cleaning tool will remove OEM
+          specifications</p>
+        <p>Make sure when installing new <xref href="brake-pads.dita">Brake Pads</xref> use OEM
+          brake pad paste BMW part # 83 19 2 158 851</p>
+        <image href="assets/pad_paste.jpg" />
+      </note>
+      <note type="warning">
+        <p>
+          <b>Important!</b>
+        </p>
+        <p>European manufactured vehicles only!</p>
+        <p>Sport <xref href="brake-pads.dita">brake pads</xref> for M3:</p>
+        <p>Because of the intense strain placed on brake discs, BMW recommends replacing the <xref
+            href="brake-discs.dita">brake discs</xref> when replacing the brake pads.</p>
+        <p>If brake discs have any signs of cracking min specification of = 13mm, replace. </p>
+      </note>
+    </prereq>
+    <context>
+      <p>
+        <b>Steps Required Before Service</b>
+      </p>
+      <ol>
+        <li>
+          <p>Lift the vehicle, placing lift arms on lift pads or dedicated pinch weld locations.</p>
+          <image href="assets/Lifting_bmw_e92.jpg" />
+        </li>
+        <li>
+          <p>Remove both rear <xref href="wheels.dita">wheels</xref>.</p>
+          <image href="assets/removing_rear_wheels_e92.jpg" />
+        </li>
+        <li>
+          <p>Remove <xref href="brake-pad-wear-sensor.dita">brake pad wear sensor</xref>.</p>
+          <image href="assets/brake_pad_wear_sensor_removed.jpg" />
+        </li>
+      </ol>
+
+    </context>
+    <steps>
+      <step>
+        <cmd>After brake pad wear sensor is removed, go ahead and remove the retaining spring.</cmd>
+        <info>
+          <p>To properly remove retaining spring, press on both upper and lower outer spring arms in
+            forward toward the caliper and with a <xref href="flat-screw-driver.dita">flat screw
+            driver</xref> (if needed), pry the outer head of the retaining spring away from the
+            caliper and remove.</p>
+          <image href="assets/retaining_spring_removal.jpg" />
+        </info>
+      </step>
+
+      <step>
+        <cmd>Remove the two black plastic guide cover plugs on the other side of the caliper.</cmd>
+        <info>
+          <p>If guide cover plugs are missing, replace along with brake service</p>
+          <image href="assets/guide_cover_plugs.jpg" />
+        </info>
+      </step>
+
+      <step>
+        <cmd>Remove the brake caliper.</cmd>
+        <substeps>
+          <substep>
+            <cmd>Loosen both upper and lower guide bolts.</cmd>
+            <info>
+              <image href="assets/guide_bolts.jpg" />
+              <note type="important">
+                <p>Removed guide bolts must be cleaned. Do not apply grease.</p>
+                <p>Check threads.</p>
+                <p>Found guide bolt threads to be damaged, replace.</p>
+                <p>
+                  <b>Guide bolt torque specs upon reinstallation</b>
+                </p>
+                <p>Hand thread bolts back with 7mm Allen (hex) until bolts stop</p>
+                <p>Torque Specification = 30 ± 5 Nm</p>
+
+              </note>
+            </info>
+          </substep>
+
+
+          <substep>
+            <cmd>Hold and remove caliper and use caliper hanger to secure in place.</cmd>
+
+            <info>
+              <note type="warning">
+                <p>Brake fluid line must never be used to hold caliper weight.</p>
+                <p>Prepare for caliper to drop once guide bolts are removed, use caliper hangers.</p>
+              </note>
+              <image href="assets/caliper_hanger.jpg" />
+            </info>
+          </substep>
+        </substeps>
+      </step>
+
+      <step>
+        <cmd>Remove brake pads.</cmd>
+        <info>
+          <image href="assets/remove_brake_pads.jpg" />
+          <p>Remove outer brake pad first.</p>
+          <note type="tip">
+            <p>Inner brake pad itself has tension springs that hug the inside of the caliper piston.</p>
+            <p>Pull on both inner brake pad ears, in a back-and-forth pull motion, and remove.</p>
+          </note>
+          <note type="important">
+            <p>One pad may be significantly worn down, <xref href="caliper-inspection.dita">inspect
+              caliper for proper function</xref>.</p>
+          </note>
+          <p>Clean brake pads and caliper carrier before reinstalling.</p>
+          <p>When reinstalling brake pads, do not apply grease on the back of pad.</p>
+        </info>
+      </step>
+
+      <step>
+        <cmd>Compress caliper piston using special tool 34 1 050.</cmd>
+        <info>
+          <note type="caution">
+            <p>
+              <b>Important!</b>
+            </p>
+            <p>Compressing caliper piston will pressurize brake fluid reservoir.</p>
+            <p>Brake fluid can leak out of reservoir, be sure to clean area immediately as brake
+              fluid is corrosive on paint.</p>
+          </note>
+          <image href="assets/compressing_piston.jpg" />
+        </info>
+      </step>
+
+      <step>
+        <cmd>Inspect brake disc for minimum thickness to ensure it meets specification.</cmd>
+        <info>
+          <p>Measure brake disc thickness with special tool 34 1 280.</p>
+          <p>Measure at the three measuring points shown in the picture.</p>
+          <p>Make sure lowest value is still within minimum specification.</p>
+          <image href="assets/digital_calipers.jpg" />
+        </info>
+      </step>
+
+      <step>
+        <cmd>Check caliper piston boot.</cmd>
+        <info>
+          <p>Verify piston boot is not damaged.</p>
+          <p>If caliper piston boot is found damaged, boot must be replaced. For further
+            instructions go to <xref href="caliper-piston-boot.dita">caliper piston boot</xref> replacement
+            procedure.</p>
+          <note type="important">
+            <p>
+              <b>Important!</b>
+            </p>
+            <p>Brake pad paste, must not come into contact with rubber caliper boot, as it may cause
+              swelling.</p>
+          </note>
+          <p>Clean caliper piston surface with brake cleaner and make sure no debris is stuck on its
+            surface.</p>
+          <p>Apply thin coat of brake pad paste # 83 19 2 158 851 on to caliper piston surface.</p>
+          <image href="assets/caliper_piston_boot.jpg" />
+          <p>Clean caliper to brake pad contact surfaces and apply thin coat of brake pad paste.</p>
+          <image href="assets/brake_pad_guide_rail.jpg" />
+          <image href="assets/caliper_ears.jpg" />
+          <p>Clean caliper bracket brake pad guide points, and apply thin coat of paste on all four
+            points.</p>
+          <image href="assets/caliper_bracket_guides.jpg" />
+        </info>
+      </step>
+
+      <step>
+        <cmd>Reverse order for installation.</cmd>
+      </step>
+
+    </steps>
+
+    <result>
+      <p>The rear brake pads and Teves floating calipers are now properly installed and torqued to
+        OEM specifications. </p>
+      <ol>
+        <li>Depress the brake pedal multiple times to create pressure back into the system.</li>
+        <li>Inspect brake fluid reservoir and make sure fluid level is at "MAX".</li>
+        <li>Reset CBS and service intervals using BMW procedure.</li>
+        <li>Test drive and make sure to follow brake pad break-in procedure.</li>
+        <li>After test drive, make sure there are no ABS lights on, no noise when braking and brake
+          pedal slightly firm when depressed.</li>
+      </ol>
+    </result>
+
+  </taskbody>
+</task>

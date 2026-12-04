@@ -1,0 +1,214 @@
+:root{
+  --color-primary:#000;
+  --color-secondary:#fff;
+  --color-accent:#1c69d4;
+  --Heading-Font:'Roboto Mono';
+  --Body-Font:'Roboto';
+}
+
+
+:root {
+  --color-primary: #000000;
+  --color-secondary: #ffffff;
+  --color-accent: #1c69d4;
+  --color-surface: #f5f7fa;
+  --color-border: #dce1e7;
+
+  /* Semantic Callouts */
+  --color-warning: #d92b2b;
+  --color-caution: #e59a24;
+  --color-tip: #1e8e5a;
+
+  /* Typography */
+  --main-font: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono-font: 'Roboto Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  font-family: var(--main-font);
+  font-size: 16px;
+  line-height: 1.6;
+  padding: 2rem 1rem;
+}
+
+.manual-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Header Banner */
+.doc-header {
+  background: var(--color-secondary);
+  border-top: 5px solid var(--color-accent);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.badge {
+  display: inline-block;
+  font-family: var(--mono-font);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--color-accent);
+  background: #eaf2fc;
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+}
+
+.doc-header h1 {
+  font-size: 1.75rem;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+}
+
+.shortdesc {
+  color: #4a525d;
+  font-size: 1.05rem;
+}
+
+/* Section Cards & Step Cards */
+.card,
+.step-card {
+  background: var(--color-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 1.75rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.card h2,
+.steps-section > h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-surface);
+}
+
+.steps-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.step-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.step-num {
+  font-family: var(--mono-font);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+  background: var(--color-accent);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.cmd {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.info p,
+.card p {
+  margin-bottom: 0.75rem;
+}
+
+.card ul,
+.card ol,
+.substeps-list {
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.card li,
+.substep-item {
+  margin-bottom: 0.5rem;
+}
+
+/* DITA Callout Boxes */
+.callout {
+  border-left: 4px solid var(--color-accent);
+  background: #f0f6ff;
+  padding: 1rem 1.25rem;
+  border-radius: 0 6px 6px 0;
+  margin: 1rem 0;
+}
+
+.callout-label {
+  display: block;
+  font-family: var(--mono-font);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.35rem;
+}
+
+.callout-warning {
+  border-left-color: var(--color-warning);
+  background: #fdf2f2;
+}
+.callout-warning .callout-label {
+  color: var(--color-warning);
+}
+
+.callout-caution,
+.callout-important {
+  border-left-color: var(--color-caution);
+  background: #fef9ee;
+}
+.callout-caution .callout-label,
+.callout-important .callout-label {
+  color: #b8740e;
+}
+
+.callout-tip {
+  border-left-color: var(--color-tip);
+  background: #effaf4;
+}
+.callout-tip .callout-label {
+  color: var(--color-tip);
+}
+
+/* Shop Photos & Diagrams */
+.step-media {
+  margin: 1rem 0;
+}
+
+.step-media img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  display: block;
+}
+.step-media img[src*="pad_paste"] {
+  max-width: 240px;
+}
+
+
+
+
+.dita-xref {
+  color: var(--color-accent);
+  font-weight: 500;
+  text-decoration: underline;
+}
